@@ -11,6 +11,8 @@ This project is devloped as part of an Agile practical assignment to understand 
 - GitHub
 - Agile Board
 - Markeddown
+- HTML
+- Python
 ## Branching Stratergy
 
 - main:stable code
